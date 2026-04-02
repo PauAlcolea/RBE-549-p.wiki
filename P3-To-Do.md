@@ -11,6 +11,3 @@ there's a lot to keep track of, so here's a list:
 - other road signs
 - ~other objects~
 - pedestrian poses
-
-### leftover things to fix:
-- "traffic pole"
