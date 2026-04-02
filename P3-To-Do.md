@@ -1,7 +1,7 @@
 there's a lot to keep track of, so here's a list:
 
 ### Phase 1 improvements
-- traffic light color detection - IN PROGRESS
+- ~traffic light color detection~
 - line color detection - IN PROGRESS
 
 ### Phase 2
