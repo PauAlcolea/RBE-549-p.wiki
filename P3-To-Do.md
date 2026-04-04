@@ -7,8 +7,8 @@ there's a lot to keep track of, so here's a list:
 ### Phase 2
 - ~vehicle orientations~
 - ~vehicle types~
-- traffic light arrows
+- ~traffic light arrows~
 - ~other road signs~
 - arrows on road
 - ~other objects~
-- pedestrian poses
+- pedestrian poses - IN PROGRESS
